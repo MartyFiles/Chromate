@@ -7,7 +7,7 @@
 
 #
 
-[![Смотреть видео](https://i.ibb.co/hqVmdJG/Post-copy-maximum.png)](https://youtu.be/a47n0fMG_I4?t=687)
+[![Смотреть видео](https://i.ibb.co/hqVmdJG/Post-copy-maximum.png)](https://youtu.be/K0qTKM-f3gg?t=687)
 
 <table align="center" style="border: none; border-collapse: collapse;">
   <tbody>
@@ -23,7 +23,7 @@
         </a>
       </td>
       <td align="center">
-        <a href="https://youtu.be/a47n0fMG_I4?t=687">
+        <a href="https://youtu.be/K0qTKM-f3gg?t=687">
           <img src="https://img.shields.io/badge/Chromate%20-red?style=for-the-badge&logo=youtube">
         </a>
       </td>
